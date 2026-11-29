@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "gunmart",
+  "version": "${version}",
+  "name": "Gun Mart",
+  "description": "A shop block that sells guns, ammo and explosives.",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": { "main": ["com.gunmart.GunMart"] },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
